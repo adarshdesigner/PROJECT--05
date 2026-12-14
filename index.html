@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Northline Estates — a premium real estate website concept for discovering considered homes, contemporary apartments and private villas.">
+  <meta name="theme-color" content="#101d2a">
+  <title>Northline Estates — Considered Living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A considered approach to finding your next address <span>—</span> <a href="#properties">Explore the collection</a></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Northline Estates home">
+      <span class="brand-mark">N<span>/</span></span>
+      <span class="brand-name">NORTHLINE <small>ESTATES</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about">Our approach</a>
+      <a href="#properties">Properties</a>
+      <a href="#lifestyle">The neighbourhood</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#enquiry">Arrange a consultation <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">NORTHLINE ESTATES · PROPERTY CONCEPT</p>
+        <h1>Find a place<br>to <em>belong.</em></h1>
+        <p class="hero-copy">Distinctive homes. Thoughtful spaces.<br>A more considered way to move forward.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#properties">Explore properties <span>↗</span></a>
+          <a class="text-link light-link" href="#about">Discover Northline <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-note"><span>01 / 04</span><span>ARCHITECTURE · LIFESTYLE · PLACE</span></div>
+      <div class="hero-vertical">A NEW PERSPECTIVE ON HOME</div>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="intro-kicker"><span class="eyebrow">01 — THE NORTHLINE POINT OF VIEW</span><span class="rule"></span></div>
+      <div class="intro-grid">
+        <h2>More than an address.<br><em>A sense of place.</em></h2>
+        <div class="intro-text">
+          <p class="large-copy">The right home changes how every day feels. We bring architecture, location and lifestyle into one clear perspective.</p>
+          <p>Northline Estates is a fictional real estate brand concept created to showcase a premium property discovery experience. Explore illustrative residences, compare spaces and imagine what could come next.</p>
+          <a class="underlined-link" href="#why">The Northline difference <span>↗</span></a>
+        </div>
+      </div>
+      <div class="intro-image-wrap">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85" alt="Warm contemporary living room with architectural detailing" loading="lazy">
+        <div class="image-caption"><span>SPACES THAT FEEL LIKE YOURS</span><span>EST. FOR THE WAY YOU LIVE</span></div>
+      </div>
+    </section>
+
+    <section class="properties section-pad" id="properties">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 — THE COLLECTION</p><h2>Spaces worth<br><em>coming home to.</em></h2></div>
+        <p class="section-aside">A curated selection of illustrative residences, each with its own character and point of view.</p>
+      </div>
+      <div class="filter-bar">
+        <div class="filter-categories" role="group" aria-label="Filter property category">
+          <button class="filter-chip active" data-category="all">All properties</button>
+          <button class="filter-chip" data-category="apartment">Apartments</button>
+          <button class="filter-chip" data-category="villa">Villas</button>
+          <button class="filter-chip" data-category="residential">Residential</button>
+        </div>
+        <label class="budget-filter">Indicative budget
+          <select id="budgetFilter" aria-label="Filter by budget">
+            <option value="all">Any budget</option>
+            <option value="1">Under ₹1 Cr</option>
+            <option value="2">₹1–2 Cr</option>
+            <option value="3">Above ₹2 Cr</option>
+          </select>
+        </label>
+      </div>
+      <div class="property-grid" id="propertyGrid">
+        <article class="property-card" data-category="villa" data-budget="3">
+          <button class="property-open" data-property="0" aria-label="View details for The Solace House">
+            <div class="property-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Minimal modern villa exterior" loading="lazy"><span class="image-index">01 / PRIVATE VILLA</span><span class="image-arrow">↗</span></div>
+            <div class="property-info"><div><p class="eyebrow">HILLSIDE RESIDENCE</p><h3>The Solace House</h3></div><p class="price">₹3.4 Cr <small>Illustrative</small></p></div>
+            <div class="property-meta"><span>4 BEDROOMS</span><span>3,200 SQ.FT.</span><span>PRIVATE GARDEN</span></div>
+          </button>
+        </article>
+        <article class="property-card" data-category="apartment" data-budget="2">
+          <button class="property-open" data-property="1" aria-label="View details for The Meridian">
+            <div class="property-image"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Modern apartment living room" loading="lazy"><span class="image-index">02 / CITY APARTMENT</span><span class="image-arrow">↗</span></div>
+            <div class="property-info"><div><p class="eyebrow">URBAN COLLECTION</p><h3>The Meridian</h3></div><p class="price">₹1.85 Cr <small>Illustrative</small></p></div>
+            <div class="property-meta"><span>3 BEDROOMS</span><span>1,850 SQ.FT.</span><span>CITY VIEWS</span></div>
+          </button>
+        </article>
+        <article class="property-card" data-category="residential" data-budget="1">
+          <button class="property-open" data-property="2" aria-label="View details for Olive Court">
+            <div class="property-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85" alt="Contemporary residential interior" loading="lazy"><span class="image-index">03 / RESIDENCES</span><span class="image-arrow">↗</span></div>
+            <div class="property-info"><div><p class="eyebrow">GARDEN DISTRICT</p><h3>Olive Court</h3></div><p class="price">₹92 L <small>Illustrative</small></p></div>
+            <div class="property-meta"><span>2 BEDROOMS</span><span>1,240 SQ.FT.</span><span>GREEN COURTYARD</span></div>
+          </button>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No concept properties match those filters. Try another selection.</p>
+      <p class="disclaimer">All property names, prices, specifications and listings on this demo are fictional and illustrative. No availability, ownership or investment claims are made.</p>
+    </section>
+
+    <section class="feature-split section-pad">
+      <div class="feature-photo"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85" alt="Luxury apartment with natural materials and open-plan design" loading="lazy"><span class="photo-tag">THE APARTMENT EDIT / 2026</span></div>
+      <div class="feature-copy">
+        <p class="eyebrow">03 — THE APARTMENT EDIT</p>
+        <h2>Elevated living,<br><em>beautifully balanced.</em></h2>
+        <p>Considered layouts, natural light and materials that bring a quiet confidence to everyday living. Discover the details that make a space feel complete.</p>
+        <ul class="detail-list"><li><span>01</span> Light-led architecture</li><li><span>02</span> Thoughtful use of space</li><li><span>03</span> A connected way of living</li></ul>
+        <a class="underlined-link" href="#properties">Explore apartment concepts <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="villa-section">
+      <div class="villa-backdrop"></div>
+      <div class="villa-content">
+        <p class="eyebrow light">04 — PRIVATE RESIDENCES</p>
+        <h2>Room to breathe.<br><em>Space to become.</em></h2>
+        <p>From landscaped gardens to generous entertaining spaces, imagine a home shaped around a slower, more personal rhythm.</p>
+        <a class="button button-light" href="#properties">View villa collection <span>↗</span></a>
+      </div>
+      <div class="villa-caption">ARCHITECTURE THAT SITS IN HARMONY WITH ITS SETTING</div>
+    </section>
+
+    <section class="details-section section-pad">
+      <div class="section-heading compact">
+        <div><p class="eyebrow">05 — THE DETAILS</p><h2>Designed around<br><em>the everyday.</em></h2></div>
+        <p class="section-aside">A home is a collection of small moments. The light at breakfast. The quiet at dusk. The room to gather.</p>
+      </div>
+      <div class="detail-gallery">
+        <figure class="gallery-large"><img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=1300&q=85" alt="Elegant neutral living room" loading="lazy"><figcaption>01 — OPEN, INVITING LIVING</figcaption></figure>
+        <figure class="gallery-small"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Modern architectural home exterior" loading="lazy"><figcaption>02 — A STRONG SENSE OF ARRIVAL</figcaption></figure>
+        <figure class="gallery-small offset"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85" alt="Calm contemporary bedroom" loading="lazy"><figcaption>03 — QUIET, PERSONAL RETREATS</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="lifestyle section-pad" id="lifestyle">
+      <div class="lifestyle-image"><img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1500&q=85" alt="Tree-lined residential neighbourhood" loading="lazy"></div>
+      <div class="lifestyle-copy">
+        <p class="eyebrow">06 — BEYOND THE FRONT DOOR</p>
+        <h2>Location is a<br><em>way of living.</em></h2>
+        <p>The neighbourhood around a home shapes its character. Think walkable streets, green spaces, local culture and the everyday essentials that make life flow.</p>
+        <div class="lifestyle-points"><span>GREEN SPACES</span><span>LOCAL CULTURE</span><span>EVERYDAY CONVENIENCE</span></div>
+      </div>
+    </section>
+
+    <section class="why section-pad" id="why">
+      <div class="why-heading"><p class="eyebrow">07 — THE NORTHLINE DIFFERENCE</p><h2>A clearer path<br>to <em>what's next.</em></h2></div>
+      <div class="why-grid">
+        <div class="why-item"><span>01</span><h3>Considered selection</h3><p>A focused presentation of properties, designed to make discovery feel clear and intentional.</p></div>
+        <div class="why-item"><span>02</span><h3>Human perspective</h3><p>We put the way you want to live at the centre of the property conversation.</p></div>
+        <div class="why-item"><span>03</span><h3>Details that matter</h3><p>Explore layouts, lifestyle cues and useful property information in one considered place.</p></div>
+      </div>
+    </section>
+
+    <section class="enquiry section-pad" id="enquiry">
+      <div class="enquiry-intro"><p class="eyebrow light">08 — START A CONVERSATION</p><h2>Your next chapter<br><em>starts here.</em></h2><p>Tell us a little about what you are looking for. This demo form validates your details and prepares an enquiry message for WhatsApp.</p><a class="text-link light-link" href="https://wa.me/918640070690" target="_blank" rel="noopener">Chat directly on WhatsApp <span>↗</span></a></div>
+      <form class="enquiry-form" id="enquiryForm" novalidate>
+        <div class="form-row"><label>Your name<input type="text" id="name" name="name" placeholder="Full name" required minlength="2"></label><label>Email address<input type="email" id="email" name="email" placeholder="you@example.com" required></label></div>
+        <div class="form-row"><label>Phone number<input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" required pattern="[0-9+() -]{8,18}"></label><label>Property interest<select id="interest" name="interest" required><option value="">Select a property type</option><option>Apartment</option><option>Villa</option><option>Residential project</option><option>Not sure yet</option></select></label></div>
+        <label>Indicative budget<select id="budget" name="budget"><option>Not decided</option><option>Under ₹1 Crore</option><option>₹1–2 Crore</option><option>Above ₹2 Crore</option></select></label>
+        <label>Anything else we should know?<textarea id="message" name="message" rows="3" placeholder="Preferred location, timeline or must-haves..."></textarea></label>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="button button-light submit-button" type="submit">Prepare WhatsApp enquiry <span>↗</span></button>
+        <p class="form-note">Demo interaction: submitting opens WhatsApp with your enquiry details. No information is stored on this website.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark">N<span>/</span></span><span class="brand-name">NORTHLINE <small>ESTATES</small></span></a><p>Considered living.<br>Distinctive places.</p><a class="back-top" href="#top">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© 2026 NORTHLINE ESTATES — FICTIONAL WEBSITE CONCEPT</span><span>DESIGNED BY <strong>ADARSH KUMAR BANDHVE</strong></span><a href="https://wa.me/918640070690" target="_blank" rel="noopener">WHATSAPP +91 86400 70690 ↗</a></div>
+    <p class="footer-disclaimer">Northline Estates is a fictional real estate website concept. Property names, prices, specifications and imagery are illustrative and do not represent verified listings or availability.</p>
+  </footer>
+
+  <div class="modal" id="propertyModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Close property details">×</button><div class="modal-image"><img id="modalImage" src="" alt=""></div><div class="modal-content"><p class="eyebrow" id="modalType"></p><h2 id="modalTitle"></h2><p class="modal-price" id="modalPrice"></p><p id="modalDescription"></p><div class="modal-specs" id="modalSpecs"></div><a class="button button-dark" id="modalEnquire" href="#enquiry">Enquire about this concept <span>↗</span></a></div></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
